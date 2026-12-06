@@ -539,9 +539,22 @@ function Footer() {
 
       </div>
       <div className="border-t border-border">
-        <div className="container-page py-6 flex flex-col sm:flex-row gap-2 items-center justify-between text-xs text-muted-foreground">
-          <div>© {new Date().getFullYear()} Клиника Д-р Чолакови. Всички права запазени.</div>
-          <div>Направено с грижа за вашето здраве.</div>
+        <div className="container-page py-6 flex flex-col items-center gap-2 text-xs text-muted-foreground">
+          <div className="flex w-full flex-col sm:flex-row gap-2 items-center justify-between">
+            <div>© {new Date().getFullYear()} Клиника Д-р Чолакови. Всички права запазени.</div>
+            <div>Направено с грижа за вашето здраве.</div>
+          </div>
+          <div>
+            Designed and developed by{" "}
+            <a
+              href="https://www.fyda.bg"
+              target="_blank"
+              rel="noopener"
+              className="underline-offset-4 hover:underline"
+            >
+              fyda.
+            </a>
+          </div>
         </div>
       </div>
     </footer>
