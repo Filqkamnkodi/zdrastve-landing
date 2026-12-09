@@ -131,7 +131,7 @@ function ImmunizationCenterPage() {
             <div className="overflow-hidden rounded-[1.25rem] shadow-soft animate-fade-up">
               <img
                 src={heroImg}
-                alt="Медицинска сестра подготвя ваксина в имунизационния център"
+                alt="Флакон с ваксина и спринцовка върху чиста клинична повърхност"
                 width={1280}
                 height={720}
                 className="h-full w-full object-cover aspect-video"
