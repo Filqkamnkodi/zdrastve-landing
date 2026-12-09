@@ -147,7 +147,7 @@ function Hero() {
             "radial-gradient(1200px 900px at 82% 48%, color-mix(in oklab, var(--primary-soft) 20%, transparent) 0%, transparent 55%), radial-gradient(700px 550px at 12% 85%, color-mix(in oklab, var(--primary-soft) 12%, transparent) 0%, transparent 60%), linear-gradient(180deg, var(--surface) 0%, white 100%)",
         }}
       />
-      <div className="container-page grid lg:grid-cols-2 gap-12 lg:gap-16 pt-10 pb-16 lg:pt-14 lg:pb-24 items-center">
+      <div className="container-page grid lg:grid-cols-2 gap-12 lg:gap-16 pt-10 pb-8 lg:pt-14 lg:pb-12 items-center">
         <div className="animate-fade-up">
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.05] text-primary-deep whitespace-pre-line">
             Медицина{"\n"}с човешко лице
@@ -201,7 +201,7 @@ function TrustStat({ value, label }: { value: string; label: string }) {
 
 function PatientRegistration() {
   return (
-    <section className="py-6 lg:py-8">
+    <section className="pb-8 lg:pb-12">
       <div className="container-page">
         <div className="relative overflow-hidden rounded-3xl border border-border/60 bg-surface p-8 lg:p-10">
           <div className="flex flex-col md:flex-row md:items-start gap-6 lg:gap-8">
