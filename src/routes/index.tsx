@@ -147,7 +147,7 @@ function Hero() {
             "radial-gradient(1200px 900px at 82% 48%, color-mix(in oklab, var(--primary-soft) 20%, transparent) 0%, transparent 55%), radial-gradient(700px 550px at 12% 85%, color-mix(in oklab, var(--primary-soft) 12%, transparent) 0%, transparent 60%), linear-gradient(180deg, var(--surface) 0%, white 100%)",
         }}
       />
-      <div className="container-page grid lg:grid-cols-2 gap-12 lg:gap-16 py-16 lg:py-24 items-center">
+      <div className="container-page grid lg:grid-cols-2 gap-12 lg:gap-16 pt-10 pb-16 lg:pt-14 lg:pb-24 items-center">
         <div className="animate-fade-up">
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.05] text-primary-deep whitespace-pre-line">
             Медицина{"\n"}с човешко лице
