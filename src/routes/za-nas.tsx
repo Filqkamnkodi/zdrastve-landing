@@ -156,7 +156,7 @@ function AboutPage() {
             <Accordion
               type="single"
               collapsible
-              className="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5"
+              className="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
             >
               {team.map((m) => (
                 <AccordionItem
