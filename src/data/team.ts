@@ -5,6 +5,7 @@ import doctorThird from "@/assets/doctor-simana-ivanova.webp";
 import nurseOne from "@/assets/med-sestra-emilia-raynova.webp";
 import nurseTwo from "@/assets/med-feldsher-albena-mirova.webp";
 import secretaryOne from "@/assets/tehnicheski-sekretar-tsvetelina-stoyanova.webp";
+import marketingFilip from "@/assets/marketing-filip-yordanov.webp";
 
 
 export type TeamMember = {
@@ -96,6 +97,14 @@ export const team: TeamMember[] = [
       "Родена в гр. Нови Пазар.",
       "Завършва Техникум по химични технологии.",
       "Работи като технически секретар в „Клиника Д-р Чолакови“, където отговаря за организацията и комуникацията с пациентите.",
+    ],
+  },
+  {
+    name: "Филип Йорданов",
+    specialty: "Маркетинг мениджър",
+    image: marketingFilip,
+    bio: [
+      "Отговаря за уебсайта, брандинга, съдържанието в социалните мрежи и платената реклама на „Клиника Д-р Чолакови“.",
     ],
   },
 ];
